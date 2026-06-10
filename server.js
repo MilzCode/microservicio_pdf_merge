@@ -87,9 +87,12 @@ app.post('/api/merge-pdfs', requireApiKey, async (req, res) => {
 // ==========================================
 // LEVANTAR SERVIDOR
 // ==========================================
-app.listen(PORT, () => {
-    console.log(`=======================================================`);
-    console.log(`🔒 API PDF Merger SEGURO corriendo en el puerto ${PORT}`);
-    console.log(`🔑 API Key configurada: ${SECRET_API_KEY}`);
-    console.log(`=======================================================`);
-});
+// app.listen(PORT, () => {
+//     console.log(`=======================================================`);
+//     console.log(`🔒 API PDF Merger SEGURO corriendo en el puerto ${PORT}`);
+//     console.log(`🔑 API Key configurada: ${SECRET_API_KEY}`);
+//     console.log(`=======================================================`);
+// });
+
+//para vercel
+module.exports = app;
