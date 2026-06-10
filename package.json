@@ -1,6 +1,6 @@
 {
   "name": "eime-pdf-merger",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Microservicio seguro para fusionar archivos PDF desde Power Automate",
   "main": "server.js",
   "scripts": {
